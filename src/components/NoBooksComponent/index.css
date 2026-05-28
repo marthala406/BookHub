@@ -1,0 +1,29 @@
+.no-books-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 48px 24px;
+  width: 100%;
+}
+
+.no-books-image {
+  width: 100%;
+  max-width: 240px;
+  height: auto;
+  margin-bottom: 24px;
+}
+
+.no-books-heading {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--dark-color);
+  margin-bottom: 12px;
+}
+
+.no-books-description {
+  font-size: 15px;
+  color: var(--dark-light);
+  max-width: 400px;
+}
